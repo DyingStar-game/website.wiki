@@ -1,8 +1,16 @@
 ########### TODO ###########
 
+# [DyingStar - Webapp] Tools
+
+Please install following tools
+
+| Tool               | Version   | Required       |
+| ------------------ | --------- | -------------- |
+| [Name of the tool] | [Version] | [Yes/Optional] |
+
 # Development Environment
 
-All developers should have [tools](./01-tools) mentioned here installed on their machine.
+All developers should have tools mentioned here installed on their machine.
 
 ## Git command-line configuration
 
